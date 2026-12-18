@@ -13,6 +13,7 @@ KCEA explores the hypothesis that enterprises can be organized around explicit k
 ### Download
 
 [KCEA White Paper](White%20Paper%20KCEA.pdf)
+
 [Performance and Technical Feasibility (PDF)](./Performance%20and%20Technical%20Feasibility.pdf)
 
 ### Topics
